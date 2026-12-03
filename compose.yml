@@ -49,7 +49,7 @@ services:
     # Uses the Dockerfile's own HEALTHCHECK (GET /healthz).
 
   greptimedb:
-    image: greptime/greptimedb:v1.3.1@sha256:a10181273b9400a30fbad6f5043b3d08e388c7d4ee30a7570e5f0241496e9ee1
+    image: greptime/greptimedb:v1.3.2@sha256:088c75184a30e2d544352f1a6a21115b40ab8600a28476d210d1bbd68f273b62
     command:
       - standalone
       - start
