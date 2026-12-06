@@ -14,7 +14,7 @@
 		"lint:fix": "oxlint --fix ."
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.9",
+		"@biomejs/biome": "2.6.10",
 		"@happy-dom/global-registrator": "20.14.6",
 		"@opentelemetry/core": "3.1.2",
 		"@testing-library/dom": "10.4.2",
