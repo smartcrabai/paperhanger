@@ -45,8 +45,8 @@ idiomatic_version_file_enable_tools = [
 ]
 
 [tools]
-python = "3.15.2"
-go = "1.27.4"
+python = "3.15.3"
+go = "1.27.5"
 # `profile = "minimal"` (skips clippy/rustfmt/rust-docs, keeping just
 # rustc/cargo/rust-std): rustup's *default* profile fails outright in this
 # environment with "Invalid cross-device link" while rolling back a
